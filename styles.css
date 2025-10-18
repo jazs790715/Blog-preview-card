@@ -147,3 +147,7 @@ p{
   height: fit-content;
 }
 
+.title:hover{
+  color: var(--Yellow);
+  cursor: pointer;
+}
