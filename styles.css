@@ -29,8 +29,11 @@
 body{
     font-family: 'Figtree', sans-serif;
     background-color: var(--Yellow);
-    margin-inline: auto;
-    padding-block: auto;
+    margin: 0 auto;
+    padding: 0 auto;
+    box-sizing: border-box;
+    justify-items: center;
+    display: flex;
 }
 
 .text-preset-1 {
@@ -71,4 +74,8 @@ p{
   font-size: 1rem;
 }
 
+.blog-card{
+  display: flex;
+  flex-direction: column;
+}
 
