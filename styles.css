@@ -56,7 +56,7 @@ body{
 .text-preset-3 {
   font-family: 'Figtree', sans-serif;
   font-weight: 500;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 150%;
   letter-spacing: 0;
 }
@@ -65,7 +65,7 @@ body{
 .text-preset-3-bold {
   font-family: 'Figtree', sans-serif;
   font-weight: 800;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 150%;
   letter-spacing: 0;
 }
@@ -74,7 +74,7 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh; /* ocupa toda la altura de la ventana */
+  min-height: 100vh;
   padding: var(--space-200);
   /* background-color: var(--Yellow); */
 }
@@ -90,7 +90,7 @@ body{
   border-color: var(--Gray-950);
   border-width: 1px;
   border-style: solid;
-  width: 327px;
+  width:clamp(20rem,50%,23rem);
   height: fit-content;
   border-radius: 20px;
   stroke: var(--Gray-950);
@@ -160,7 +160,7 @@ body{
   cursor: pointer;
 }
 
-@media (min-width: 768px) { 
+/* @media (min-width: 768px) { 
   .blog-card {
     width: 354px;
   }
@@ -170,5 +170,5 @@ body{
   .blog-card {
     width: 384px;
   }
-}
+} */
 
