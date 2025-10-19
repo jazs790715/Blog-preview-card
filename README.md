@@ -1,93 +1,236 @@
-# Frontend Mentor - Blog preview card
+# Frontend Mentor - Blog Preview Card Solution
 
-![Design preview for the Blog preview card coding challenge](./preview.jpg)
+This is a solution to the [Blog preview card challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/blog-preview-card-ckPaj01IcS). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
-## Welcome! 👋
+## Table of contents
 
-Thanks for checking out this front-end coding challenge.
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshots](#screenshots)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+- [Author](#author)
+- [Feedback & Contributions](#feedback--contributions)
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+## Overview
 
-**To do this challenge, you need a basic understanding of HTML and CSS.**
+### The challenge
 
-## The challenge
-
-Your challenge is to build out this blog preview card and get it looking as close to the design as possible.
-
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
-
-Your users should be able to:
+Users should be able to:
 
 - See hover and focus states for all interactive elements on the page
+- View the card with responsive design across different screen sizes
+- Experience smooth transitions and modern styling
 
-Want some support on the challenge? [Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+### Screenshots
 
-## Where to find everything
+#### Desktop Version
+![Blog Preview Card Desktop](./blog_preview_card_desktop.png)
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+#### Mobile Version
+![Blog Preview Card Mobile](./blog_preview_card_mobile.png)
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+#### Hover Effect Demonstration
+![Blog Preview Card Hover Effect](./blog_preview_card_hover_desktop.png)
 
-If you would like the design files (we provide Sketch & Figma versions) to inspect the design in more detail, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+*The blog preview card showing responsive design with custom styling and interactive hover effects on the title*
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+### Links
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+- Solution URL: [GitHub Repository](https://github.com/jazs790715/Blog-preview-card)
+- Live Site URL: [GitHub Pages](https://jazs790715.github.io/Blog-preview-card/)
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+## My process
 
-## Building your project
+### Built with
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+- Semantic HTML5 markup
+- CSS custom properties (CSS Variables)
+- Flexbox for layout
+- Mobile-first responsive design
+- Local font files (Figtree family)
+- Modern CSS features (box-shadow, border-radius, hover states)
+- Figma design files (for precise measurements and design tokens)
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+**Custom Modifications:**
+- Custom spacing system using CSS variables
+- Professional box-shadow effects
+- Responsive breakpoints for multiple screen sizes
+- Optimized typography system with preset classes
+- Personal branding and attribution
 
-## Deploying your project
+### What I learned
 
-As mentioned above, there are many ways to host your project for free. Our recommend hosts are:
+During this project, I reinforced my understanding of several key concepts and implemented advanced CSS techniques:
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+**CSS Custom Properties for Design System**: I created a comprehensive spacing and color system using CSS variables, making the design more maintainable and consistent.
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://medium.com/frontend-mentor/frontend-mentor-trusted-hosting-providers-bf000dfebe).
+**Advanced Typography System**: Instead of basic font declarations, I implemented a scalable typography system with preset classes for different text styles.
 
-## Create a custom `README.md`
+**Professional Figma Workflow**: This project allowed me to work more professionally with Figma design files, transitioning from static JPG designs to actual Figma files. I learned to:
+- Extract precise measurements, spacing, and typography specifications directly from Figma
+- Understand and implement the design system tokens (spacing, colors, typography presets)
+- Work with Figma's developer handoff features to get exact CSS values
+- Analyze component structure and spacing relationships in a professional design tool
+- Export assets directly from Figma with the correct specifications
+- Better understand the designer-developer workflow in professional environments
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+**CSS Custom Properties for spacing and colors:**
+```css
+:root{
+  --Yellow:   hsl(47, 88%, 63%);
+  --Gray-950: hsl(0, 0%, 7%);
+  --Gray-500: hsl(0, 0%, 42%);
+  --White:    hsl(0, 0%, 100%);
+  
+  --space-200: 1.5rem;   /* 24px */
+  --space-150: 0.75rem; /* 12px */
+  --space-100: 0.5rem;  /* 8px */
+  --space-50: 0.25rem;  /* 4px */
+}
+```
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+**Typography Preset System:**
+```css
+.text-preset-1 {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  line-height: 150%;
+  letter-spacing: 0;
+}
+```
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+**Modern Box Shadow Effects:**
+```css
+.blog-card{
+  border-color: var(--Gray-950);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 20px;
+  box-shadow: 0.5rem 0.5rem 0 0 black;
+}
+```
 
-## Submitting your solution
+**Semantic HTML Structure:**
+```html
+<article class="blog-card">
+  <div class="blog-card-image">
+    <img src="./assets/images/illustration-article.svg" alt="blog-preview-image">
+  </div>
+  <div class="blog-content">
+    <div class="category text-preset-3-bold">Learning</div>
+    <div class="publish-date text-preset-2">Published 21 Dec 2023</div>
+    <div class="title text-preset-1">HTML & CSS foundations</div>
+    <div class="description text-preset-2">
+      These languages are the backbone of every website, defining structure, content, and presentation.
+    </div>
+  </div>
+  <div class="blog-author">
+    <div class="avatar">
+      <img src="./assets/images/image-avatar.webp" alt="image-avatar">
+    </div>
+    <span class="name text-preset-3-bold">Greg Hooper</span>
+  </div>
+</article>
+```
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://medium.com/frontend-mentor/a-complete-guide-to-submitting-solutions-on-frontend-mentor-ac6384162248) for tips on how to do this.
+### Continued development
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+Areas I want to focus on in future projects:
 
-## Sharing your solution
+- **Advanced CSS Grid**: Exploring complex layouts with CSS Grid for more sophisticated designs
+- **CSS Animations**: Adding subtle transitions and micro-interactions
+- **Performance optimization**: Implementing better font loading strategies and image optimization
+- **Accessibility improvements**: Adding proper ARIA labels, focus management, and screen reader support
+- **JavaScript enhancement**: Adding dynamic content and interactive features
+- **Modern CSS features**: Exploring container queries, CSS nesting, and other cutting-edge features
 
-There are multiple places you can share your solution:
+### Useful resources
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Tweet [@frontendmentor](https://twitter.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in the tweet. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on other social channels like LinkedIn.
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+- [CSS Custom Properties Guide](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) - Essential for creating maintainable design systems
+- [Figtree Font Family](https://fonts.google.com/specimen/Figtree) - Perfect modern font choice for this project
+- [CSS Box Shadow Generator](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) - Helped me create the distinctive card shadow effect
+- [Flexbox Complete Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - Essential for the card layout structure
+- [CSS Spacing Systems](https://alistapart.com/article/spacing-systems/) - Inspired the custom spacing variable system
+- [Figma for Developers](https://www.figma.com/developers) - Comprehensive guide for working with Figma design files
+- [Figma Academy](https://www.figma.com/academy/) - Free courses and tutorials for mastering Figma
+- [Design Tokens in Figma](https://help.figma.com/hc/en-us/articles/360040316193-Guide-to-design-tokens) - Understanding design systems and tokens workflow
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+## Author
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+- Website - [Johan Zambrano](https://github.com/jazs790715)
+- Frontend Mentor - [@jazs790715](https://www.frontendmentor.io/profile/jazs790715)
+- GitHub - [@jazs790715](https://github.com/jazs790715)
+- Location - Guayaquil, Ecuador
 
-## Got feedback for us?
+---
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+## Project Structure
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
+```
+Blog-preview-card/
+├── assets/
+│   ├── fonts/
+│   │   ├── static/
+│   │   │   ├── Figtree-ExtraBold.ttf
+│   │   │   └── Figtree-Medium.ttf
+│   │   ├── Figtree-Italic-VariableFont_wght.ttf
+│   │   ├── Figtree-VariableFont_wght.ttf
+│   │   └── OFL.txt
+│   └── images/
+│       ├── favicon-32x32.png
+│       ├── illustration-article.svg
+│       └── image-avatar.webp
+├── design/
+│   ├── active-states.jpg
+│   ├── desktop-design.jpg
+│   └── mobile-design.jpg
+├── blog_preview_card_desktop.png
+├── blog_preview_card_hover_desktop.png
+├── blog_preview_card_mobile.png
+├── index.html
+├── styles.css
+├── style-guide.md
+├── preview.jpg
+└── README.md
+```
 
-**Have fun building!** 🚀
+## Features
+
+- ✨ **Responsive Design**: Optimized for mobile (375px), tablet (768px), and desktop (1440px)
+- 🎨 **Modern Design System**: Custom CSS variables for consistent spacing and colors
+- 📝 **Typography System**: Scalable font presets for consistent text styling
+- 🔲 **Custom Card Design**: Professional box-shadow and border styling
+- ⚡ **Hover Effects**: Interactive title hover with smooth color transitions
+- 🎯 **Semantic HTML**: Proper use of `<article>`, `<main>`, and semantic elements
+- 📱 **Mobile-First**: Responsive design approach starting from mobile
+- 🖼️ **Optimized Assets**: Properly formatted images and fonts
+
+## Feedback & Contributions
+
+💬 **I welcome all feedback!** Whether you're a fellow developer, designer, or just someone browsing through my work, your insights are incredibly valuable to me.
+
+I'm particularly interested in feedback about:
+- **Code quality and best practices**: Any suggestions for cleaner, more efficient code
+- **Design improvements**: Ideas for better UI/UX or visual enhancements  
+- **Accessibility**: Ways to make the site more accessible to all users
+- **Performance optimizations**: Suggestions for faster loading and better performance
+- **Development process**: Tips on workflow, tools, or methodologies
+- **CSS techniques**: Advanced CSS methods or modern approaches
+
+Feel free to:
+- Open an issue on GitHub
+- Leave comments on my Frontend Mentor solution
+- Connect with me on social media
+- Share your thoughts via email or any platform
+
+**Every piece of feedback helps me grow as a developer!** 🚀
+
+---
+
+Challenge by [Frontend Mentor](https://www.frontendmentor.io?ref=challenge). Coded by [Johan Zambrano](https://github.com/jazs790715).
